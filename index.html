@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <h1>Modern restaurant</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#accommodation">Accommodation</a>
+      <a href="#contact">Contact</a>
+      <a href="#reservation">Reservation</a>
+      <a href="#view point">View Point</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Welcome to Modern restaurant</h2>
+<p><strong> the finest dishes in town!
+    modern restaurant Hotel & Suites is an exemplification of modern restaurant’s 
+    commitment to comfort, for both the business and leisure traveller.
+     Situated on the tidal Tudor creek in Kenya’s historical city of Mombasa,
+      the hotel boasts 100 rooms and suites, a bar, restaurant, fitness centre and pool garden overlooking the estuary of a river into the Indian Ocean. This landmark property’s exterior design is heavily influenced by classical Moorish architecture featuring horseshoe arches and decorative tiles. CityBlue Creekside Hotel & Suites also offers space for corporate and private events with a maximum capacity of 300 people as well as lush event gardens for intimate functions.
+  </strong></p>
+  <a href="#reservation"><button>Reserve a Table</button></a>
+</section>
+
+<!-- FEATURED -->
+<section class="featured container">
+  <h2>Our Specials</h2>
+  <div class="dishes">
+    <div class="dish-card">
+      <img src="images/pizza.jpg" alt="Pizza">
+      <h3>Margherita Pizza</h3>
+    </div>
+    <div class="dish-card">
+      <img src="images/burger.jpg" alt="Burger">
+      <h3>Cheese Burger</h3>
+    </div>
+    <div class="dish-card">
+      <img src="images/pasta.jpg" alt="Pasta">
+      <h3>Spaghetti Pasta</h3>
+    </div>
+
+    <div class="dish-card">
+      <img src="images/salad.jpg" alt="Salad">
+      <h3>Caesar Salad</h3>
+  </div>
+
+  <div class="dish-card">
+    <img src="images/icecream.jpg" alt="Ice Cream">
+    <h3>Ice Cream</h3>
+  </div>
+
+  <div class="dish-card">
+    <img src="images/cake.jpg" alt="Cake">
+    <h3>Chocolate Cake</h3>
+  </div>
+
+  <div class="dish-card">
+    <img src="images/juicefruit.jpg" alt="Juice">
+    <h3>Orange Juice</h3>
+  </div>
+
+  <div class="dish-card">
+    <img src="images/sea food.jpg" alt="Sea Food">
+    <h3>Sea Food</h3>
+  </div>
+
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu container">
+  <h2>Our Menu</h2>
+
+  <h3>Appetizers</h3>
+  <ul>
+    <li>Bruschetta - $5</li>
+    <li>Garlic Bread - $4</li>
+    <li>Caesar Salad - $6</li>
+  </ul>
+
+  <h3>Main Course</h3>
+  <ul>
+    <li>Margherita Pizza - $12</li>
+    <li>Cheese Burger - $10</li>
+    <li>Spaghetti Pasta - $11</li>
+  </ul>
+
+  <h3>Drinks</h3>
+  <ul>
+    <li>Coca-Cola - $2</li>
+    <li>Orange Juice - $3</li>
+    <li>Mineral Water - $1.5</li>
+  </ul>
+
+  <h3>Desserts</h3>
+  <ul>
+    <li>Chocolate Cake - $5</li>
+    <li>Ice Cream - $4</li>
+    <li>Cheesecake - $6</li>
+  </ul>
+</section>
+
+<!--Accommodation -->
+<section id="accommodation" class="accommodation container">
+  <h2>Accommodation</h2>
+  <p><strong>Welcome to our luxurious accommodation!</strong></p>
+  <p><strong>Book your stay with us today!</strong></p>
+
+  <div class="accommodation-grid">
+
+    <!-- Large Image -->
+    <div class="large-image">
+      <img src="images/room.jpg" alt="Main Room">
+      <div class="overlay-text">Luxury Suite Experience</div>
+    </div>
+
+    <!-- Small Images -->
+    <div class="small-images">
+      <div class="small-box">
+        <img src="images/pool.jpg" alt="Pool">
+        <p>Relax at our pool</p>
+      </div>
+
+      <div class="small-box">
+        <img src="images/room2.jpg" alt="Room">
+        <p>Comfortable rooms</p>
+      </div>
+
+      <div class="small-box">
+        <img src="images/room3.jpg" alt="Room">
+        <p>Modern design</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!--View point-->
+<section id="view point" class="viewpoint container">
+  <h1>View Point</h1>
+
+  <div class="carousel">
+    <div class="slides">
+      <div class="slide"><img src="images/slide1.jpg" alt="Slide 1"></div>
+      <div class="slide"><img src="images/slide2.jpg" alt="Slide 2"></div>
+      <div class="slide"><img src="images/slide3.jpg" alt="Slide 3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact container">
+  <h2>Contact Us</h2>
+  <p>Address: Nairobi, Kenya</p>
+  <p>Phone: +254 712 345 678</p>
+  <p>Email: info@deliciousbites.co.ke</p>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation" class="reservation container">
+  <h2>Book a Table</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="date" required>
+    <input type="time" required>
+    <a href="#reservation" class="btn">Reserve a Table</a>
+  </form>
+</section>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  /* ===== ACCOMMODATION SLIDER ===== */
+  const accSlides = document.querySelector('.accommodation .slides');
+  const accTotal = document.querySelectorAll('.accommodation .slide').length;
+  let accIndex = 0;
+
+  function nextAccSlide() {
+    accIndex++;
+    if (accIndex >= accTotal) accIndex = 0;
+    accSlides.style.transform = `translateX(-${accIndex * 100}%)`;
+  }
+
+  setInterval(nextAccSlide, 5000); // 5 seconds
+
+
+  /* ===== VIEWPOINT SLIDER ===== */
+  const viewSlides = document.querySelector('.viewpoint .slides');
+  const viewTotal = document.querySelectorAll('.viewpoint .slide').length;
+  let viewIndex = 0;
+
+  function nextViewSlide() {
+    viewIndex++;
+    if (viewIndex >= viewTotal) viewIndex = 0;
+    viewSlides.style.transform = `translateX(-${viewIndex * 100}%)`;
+  }
+
+  setInterval(nextViewSlide, 4000); // 4 seconds
+
+});
+</script>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Delicious Bites</p>
+</footer>
+
+</body>
+</html>
